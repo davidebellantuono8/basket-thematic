@@ -1,0 +1,3 @@
+[build]
+  command = "mkdir -p site && cp app.py engine.py data_io.py site/"
+  publish = "site"

@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.netlify/
+
+# copie generate dal build Netlify
+site/app.py
+site/engine.py
+site/data_io.py

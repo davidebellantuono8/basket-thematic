@@ -1,0 +1,25 @@
+BKT SAT THEMATIC EQUITY - DYNAMIC 70/30 v7
+
+AVVIO
+1) Estrarre tutto lo ZIP in una cartella.
+2) Fare doppio clic su AVVIA_APP.bat.
+3) Al primo avvio serve Internet per installare automaticamente le librerie.
+4) Python 3.11 o superiore deve essere gia' installato sul PC.
+
+PORTABILITA'
+L'ambiente Python NON viene creato dentro la cartella dell'app.
+Viene creato in un percorso corto sotto AppData\Local\BKTApps\TEv7, evitando gli errori Windows di percorso troppo lungo.
+Lo ZIP puo' quindi essere copiato ed estratto anche su un altro PC con Python installato.
+
+MODELLO DEFAULT
+- 70% Momentum / 30% Rischio
+- Leadership: 45% 6M, 35% 3M, 10% 12M, 10% RS 6M vs MSCI World
+- Risk Model: 3 anni settimanali + Ledoit-Wolf
+- 3-5 fondi
+- max 40% per fondo
+- ribilanciamento bimestrale
+- storico sempre dal 01/09/2024
+- nessun buffer: ogni data bimestrale applica la nuova allocazione
+
+DATI
+Per ricostruire il portafoglio dal 01/09/2024 con lookback 3Y, usare preferibilmente serie che partano da circa 01/09/2021.
